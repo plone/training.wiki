@@ -11,7 +11,7 @@ Each training lives in its own directory and should be able to build by its own.
 ## Tests 
 This tests will be run against the repository via CI.
 
-However if you start working on a document it would be helpful and faster to include these
+However if you start writing it would be helpful and faster to include these
 already in your local writing flow.
 
 - [ ] Spell-check
@@ -22,6 +22,7 @@ already in your local writing flow.
 - [ ] Documents not longer than 1000 lines
 - [ ] Link-check
 - [ ] Catch insensitive, inconsiderate writing (http://alexjs.com/)
+- [ ] (Certain) weasel words (https://github.com/btford/write-good)
 
 ### Bonus Tests
 - [ ] Check for Unexpanded Acronym
