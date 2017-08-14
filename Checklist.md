@@ -26,6 +26,7 @@ This tests will be run against the repository via CI.
 However if you start writing it would be helpful and faster to include these
 already in your local writing flow.
 
+- [ ] reST linting (for sphinx)
 - [ ] Spell-check
 - [ ] Word consistency (like GitHub, JavaScript)
 - [ ] No 'So' at the beginning of sentences
