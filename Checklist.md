@@ -1,4 +1,4 @@
-# A Checklist For All Trainings In This Repository
+# A Checklist For All Trainings
 
 ## Repository Structure Per Training Directory
 Each training lives in its own directory and should be able to build by its own.
