@@ -7,6 +7,7 @@
 - [ ] Main index
 - [ ] Main /about with good content and info about all trainer
 - [ ] Main glossary
+- [ ] A /docs with documentation about writing style, testing, deployment, etc,..
 
 
 
