@@ -1,5 +1,14 @@
 # A Checklist For All Trainings
 
+## Repository Structure For the /
+- [ ] A main conf.py (for training.plone.org)
+- [ ] Main test directory
+- [ ] Main build (make) file (for build and deploy all)
+- [ ] Main index
+- [ ] Main /about with good content
+- [ ] Main glossary
+
+
 ## Repository Structure Per Training Directory
 Each training lives in its own directory and should be able to build by its own.
 
@@ -15,6 +24,10 @@ This tests will be run against the repository via CI.
 However if you start writing it would be helpful and faster to include these
 already in your local writing flow.
 
+## Deployment
+
+- [ ] Build and deploy every training 'standalone'
+- [ ] Build and deploy all in one
 - [ ] Spell-check
 - [ ] Word consistency (like GitHub, JavaScript)
 - [ ] No 'So' at the beginning of sentences
