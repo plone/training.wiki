@@ -5,8 +5,9 @@
 - [ ] Main test directory
 - [ ] Main build (make) file (for build and deploy all)
 - [ ] Main index
-- [ ] Main /about with good content
+- [ ] Main /about with good content and info about all trainer
 - [ ] Main glossary
+
 
 
 ## Repository Structure Per Training Directory
@@ -24,10 +25,6 @@ This tests will be run against the repository via CI.
 However if you start writing it would be helpful and faster to include these
 already in your local writing flow.
 
-## Deployment
-
-- [ ] Build and deploy every training 'standalone'
-- [ ] Build and deploy all in one
 - [ ] Spell-check
 - [ ] Word consistency (like GitHub, JavaScript)
 - [ ] No 'So' at the beginning of sentences
@@ -40,6 +37,11 @@ already in your local writing flow.
 
 ### Bonus Tests
 - [ ] Check for Unexpanded Acronym
+
+## Deployment
+
+- [ ] Build and deploy every training 'standalone'
+- [ ] Build and deploy all in one
 
 ### Notes
 
