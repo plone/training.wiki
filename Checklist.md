@@ -40,6 +40,10 @@ already in your local writing flow.
 ### Bonus Tests
 - [ ] Check for Unexpanded Acronym
 
+#### Testing Tools
+
+- https://github.com/testthedocs/ttd-textlint
+- https://github.com/testthedocs/plone-docsbuilder
 ## Deployment
 
 - [ ] Build and deploy every training 'standalone'
