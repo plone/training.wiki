@@ -44,6 +44,7 @@ already in your local writing flow.
 - https://github.com/testthedocs/ttd-textlint
 - https://github.com/testthedocs/plone-docsbuilder
 - https://github.com/testthedocs/plone-lint
+- https://github.com/testthedocs/henry
 
 ## Deployment
 - [ ] Build and deploy every training 'standalone'
