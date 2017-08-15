@@ -35,7 +35,15 @@ This is less of a 'problem' for 'more advanced' people who are following a 'deve
 
 Currently we tell people 'setup Sphinx, clone the training repo and run make html'. This is hard and can be a 'stopper' for less experienced people.
 
-If we tell people to install something it should be well documented and kind of easy, like installing an 'app on macOS or Windows'.    
+If we tell people to install something it should be well documented and kind of easy, like installing an 'app on macOS or Windows'.
+
+### Possible Solutions
+
+#### Containerd
+Have every training as container, this works well on Linux, Windows and macOS. Still what to do with *BSD ?
+
+#### Vagrant Boxes
+Have a vagrant box for every training documentation, Overkill on resources and work intensive, but works on all platforms
 
 
   
