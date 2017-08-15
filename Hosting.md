@@ -35,7 +35,7 @@ This is less of a 'problem' for 'more advanced' people who are following a 'deve
 
 Currently we tell people 'setup Sphinx, clone the training repo and run make html'. This is hard and can be a 'stopper' for less experienced people.
 
-If we tell people to install something it should be well documented and kind of easy, like installing an 'app on macOS or windows'.    
+If we tell people to install something it should be well documented and kind of easy, like installing an 'app on macOS or Windows'.    
 
 
   
