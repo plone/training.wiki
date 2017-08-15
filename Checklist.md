@@ -9,6 +9,7 @@
 - [ ] Main glossary
 - [ ] A /docs with documentation about writing style, testing, deployment, etc,..
 - [ ] A _static directory for media/images
+- [ ] Link from index page to about to explain and more info
 
 
 ## Repository Structure Per Training Directory
