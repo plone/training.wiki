@@ -8,7 +8,7 @@
 - [ ] Main /about with good content and info about all trainer
 - [ ] Main glossary
 - [ ] A /docs with documentation about writing style, testing, deployment, etc,..
-
+- [ ] A _static directory for media/images
 
 
 ## Repository Structure Per Training Directory
@@ -41,11 +41,11 @@ already in your local writing flow.
 - [ ] Check for Unexpanded Acronym
 
 #### Testing Tools
-
 - https://github.com/testthedocs/ttd-textlint
 - https://github.com/testthedocs/plone-docsbuilder
-## Deployment
+- https://github.com/testthedocs/plone-lint
 
+## Deployment
 - [ ] Build and deploy every training 'standalone'
 - [ ] Build and deploy all in one
 
