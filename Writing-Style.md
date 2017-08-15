@@ -4,3 +4,4 @@
 - make sure of glossary use
 - topic descriptions ?
 - header always with Capital letter for every first letter in every word
+- links should be "in text" and not in the footer 
