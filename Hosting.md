@@ -23,6 +23,19 @@ RTD is connected with a webhook to the docs repository, that means if you commit
 
 Still a interesting challenge !
 
-The new repository structure will **not work** with RTD out of the box, the questions here is what are the reasons to have the docs on T.P.O and RTD ?
+The new repository structure will **not work** with RTD out of the box, the questions here is, what are the reasons to have the docs on T.P.O and RTD ?
+
+There are different ways/solutions IMHO we should not forget the 'user story', too!
+
+What does it mean ?
+
+Besides finding a good solution for deploying and hosting we should also take in that people need/want to have the docs locally running.
+
+This is less of a 'problem' for 'more advanced' people who are following a 'developer training' but it can hard for people who normally do not use pip/buildout/python/.....
+
+Currently we tell people 'setup Sphinx, clone the training repo and run make html'. This is hard and can be a 'stopper' for less experienced people.
+
+If we tell people to install something it should be well documented and kind of easy, like installing an 'app on macOS or windows'.    
+
 
   
