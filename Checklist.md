@@ -33,7 +33,7 @@ already in your local writing flow.
 - [ ] No 'So' at the beginning of sentences
 - [ ] One sentence per line
 - [ ] Line limit more or less 130 characters
-- [ ] Documents not longer than 1000 lines
+- [ ] Documents not longer than 600 lines
 - [ ] Link-check
 - [ ] Catch insensitive, inconsiderate writing (http://alexjs.com/)
 - [ ] (Certain) weasel words (https://github.com/btford/write-good)
