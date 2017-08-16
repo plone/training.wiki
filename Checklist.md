@@ -17,7 +17,7 @@ Each training lives in its own directory and should be able to build by its own.
 
 - [ ] A conf.py, configured per training
 - [ ] A index.rst
-- [ ] A glossary with 'special words' for this certain training <sup id="a1">[1](#f1)</sup>
+- [ ] Include main glossary, add there special terms for your training <sup id="a1">[1](#f1)</sup>
 - [ ] A unified about directory/chapter with explanations and links to other trainings/main training site
 
 
