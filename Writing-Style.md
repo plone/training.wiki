@@ -19,3 +19,20 @@ Please use ``-`` and not ``_`` for naming folder
 **Good**: mastering-plone
 
 Underscores are only used for templates like ``_templates`` and for static directories like ``_static``.
+
+# Index
+
+```
+:About: Deploying Plone with Ansible and OpsWorks
+:Level: All levels
+```
+Add this always to the index.rst of a training, of course you will need to adjust it, according to the training.
+
+## Levels
+
+We use two different ones
+
+- All levels = suited for everyone
+- Experienced = 'only' for people with Plone programming knowledge
+
+_**This needs to go into /about, too **_
