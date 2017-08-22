@@ -22,6 +22,8 @@ Please use ``-`` and not ``_`` for naming folder
 
 Underscores are only used for templates like ``_templates`` and for static directories like ``_static``.
 
+This is also good to see the difference between written content and template file and such stuff
+
 # Index
 
 ```
