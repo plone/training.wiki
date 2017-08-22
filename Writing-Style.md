@@ -7,6 +7,7 @@
 - links should be "in text" and not in the footer
 - "write out acronyms, meaning if you write ttw do it like ttw (trough the web) for teh first time you use it in a document.
 - **Do not** use tabs ! 
+- **Do not check docs against pep8, flake8, etc**
 
 # Naming Convention
 Writing is **not** coding !
