@@ -6,7 +6,7 @@
 - header always with Capital letter for every first letter in every word
 - links should be "in text" and not in the footer
 - "write out acronyms, meaning if you write ttw do it like ttw (trough the web) for teh first time you use it in a document.
-- *Do not* use tabs ! 
+- **Do not** use tabs ! 
 
 # Naming Convention
 Writing is **not** coding !
