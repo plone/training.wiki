@@ -40,3 +40,11 @@ We use two different ones
 - Experienced = 'only' for people with Plone programming knowledge
 
 _**This needs to go into /about, too **_
+
+
+If you use
+```
+ py:mod
+```
+
+Please make sure the mod you want to include is configured in Sphinx, otherwise it will not work !
