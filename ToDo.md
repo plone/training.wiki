@@ -1,0 +1,2 @@
+- ... /build/docs/javascript-scratchpad.rst: WARNING: document isn't included in any toctree
+- .. /build/docs/training_installation.rst: WARNING: document isn't included in any toctree 
