@@ -8,3 +8,8 @@
 - /build/docs/mockup.rst:14: WARNING: py:mod reference target not found: plone.app.widgets
 - /build/docs/mockup.rst:23: WARNING: py:mod reference target not found: mockup-core
 - /build/docs/mockup.rst:23: WARNING: py:mod reference target not found: patternslib
+
+## JavaScript:
+
+- which install instructions ?
+  - WARNING: unknown document: /plone_training_config/instructions
