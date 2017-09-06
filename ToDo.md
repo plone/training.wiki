@@ -1,8 +1,9 @@
 ## Intersphinx
 
 To be able to use intersphinx we need to add labels to needed parts on docs.plone.org
-
 If we reach the point where we split the training docs, we need to do that for each training, too
+
+Unify :ref: prefixes, currently these are messy and we use the same on different locations which is not working, this is also one reason for not using includes, blindly
 
 ## Modules
 - /build/docs/development-process.rst:8: WARNING: py:mod reference target not found: plone.api
