@@ -48,3 +48,20 @@ If you use
 ```
 
 Please make sure the mod you want to include is configured in Sphinx, otherwise it will not work !
+
+## Includes
+
+Using
+```rst
+..include::
+```
+is most of the time **not cool**, be really careful with this !
+
+### Reasons
+
+* different tone of voice
+* different writing style
+* possible different audience
+* possible different reST style
+* multiple reference-labels (same ones), which will result in build errors
+* no control of the *included file* as in changes
