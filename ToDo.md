@@ -1,5 +1,8 @@
-- ... /build/docs/javascript-scratchpad.rst: WARNING: document isn't included in any toctree
-- .. /build/docs/training_installation.rst: WARNING: document isn't included in any toctree 
+## Intersphinx
+
+To be able to use intersphinx we need to add labels to needed parts on docs.plone.org
+
+If we reach the point where we split the training docs, we need to do that for each training, too
 
 ## Modules
 - /build/docs/development-process.rst:8: WARNING: py:mod reference target not found: plone.api
