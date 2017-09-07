@@ -5,6 +5,11 @@ If we reach the point where we split the training docs, we need to do that for e
 
 Unify :ref: prefixes, currently these are messy and we use the same on different locations which is not working, this is also one reason for not using includes, blindly
 
+## Makefile
+
+- cleanup Makefile, lots of the options are never used
+- create $VARIABLE for make presentation to unify Makefile
+
 ## Modules
 - /build/docs/development-process.rst:8: WARNING: py:mod reference target not found: plone.api
 - /build/docs/javascript-scratchpad.rst:13: WARNING: py:mod reference target not found: plone.resource
